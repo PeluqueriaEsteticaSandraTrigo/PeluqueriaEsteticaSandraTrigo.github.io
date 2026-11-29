@@ -38,7 +38,7 @@
   DATOS VERIFICADOS (ficha de Google vía mallorca.com, actualizada 30/07/2026): Carrer de Bartomeu Sureda i Miserol, 5, 07013 Palma ·
   603 80 37 28 · L, M, J, V 9–19 · X 12–19 · S 9–13 · D cerrado · 4,8 ★ / 78 reseñas · Sandra y Nazaret · consulta previa ·
   aparcamiento gratuito en la calle · pago tarjeta/débito/contactless.
-  PENDIENTE (marcado en amarillo en la web): textos de reseñas reales, fotos reales (ahora Unsplash), tarifas,
+  PENDIENTE (marcado en amarillo en la web): fotos reales (ahora Unsplash), tarifas, titular/NIF/email del aviso legal,
   confirmar WhatsApp en el 603 80 37 28, titular/NIF de la política de cookies.
 -->
 <style>
@@ -258,7 +258,7 @@ section.sec{padding:5.5rem 0}
   padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;
 }
 .stars{color:#E09F3E;letter-spacing:.14em;font-size:1rem}
-.rev-card p{font-size:.95rem;color:var(--navy-soft)}
+.rev-card p{font-size:.93rem;line-height:1.6;color:var(--navy-soft)}
 .rev-card b{font-size:.82rem;color:var(--navy)}
 
 .faq-wrap{max-width:780px;margin:3.5rem auto 0;display:grid;gap:.75rem}
@@ -356,7 +356,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 .cookies .acts{display:flex;gap:.55rem}
 .cookies .btn{min-height:40px;padding:.5rem 1rem;font-size:.8rem}
 
-dialog{
+dialog{max-height:88vh;overflow-y:auto;
   border:0;border-radius:18px;padding:1.8rem;max-width:min(520px,92vw);
   background:var(--surface);color:var(--navy);margin:auto;
 }
@@ -709,30 +709,30 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
           <span class="kicker">4,8 ★ en Google (78 reseñas)</span>
           <h2>La experiencia de nuestras clientas</h2>
         </div>
-        <span class="demo-pill">Puntuación real de Google · textos pendientes de añadir</span>
+        <a class="btn outline" href="https://www.google.com/search?q=Peluquer%C3%ADa+y+Est%C3%A9tica+Sandra+Trigo" target="_blank" rel="noopener">Ver todas en Google ↗</a>
       </div>
 
       <div class="rev-grid">
         <article class="rev-card rv">
           <div>
             <div class="stars">★★★★★</div>
-            <p style="margin-top:.6rem">«<span class="demo-pill">Pegar aquí el texto de una reseña real de Google</span>»</p>
+            <p style="margin-top:.6rem">«Una experiencia de 10! El centro es fantástico, pero lo mejor de todo es Sandra. Además de ser una esteticista increíblemente profesional y detallista, es súper simpática, atenta y cercana. Te hace sentir cómoda desde el primer minuto y se nota que le apasiona su trabajo. Salgo encantada con los resultados y con el trato recibido. ¡Totalmente recomendable, sin duda volveré pronto!»</p>
           </div>
-          <b>— Nombre de la clienta</b>
+          <b>— Angel Martinez S. · Google</b>
         </article>
         <article class="rev-card rv">
           <div>
             <div class="stars">★★★★★</div>
-            <p style="margin-top:.6rem">«<span class="demo-pill">Pegar aquí el texto de una reseña real de Google</span>»</p>
+            <p style="margin-top:.6rem">«Hay lugares que no solo te cambian el pelo o te hacen un tratamiento, también consiguen que salgas sintiéndote mejor contigo misma. Este salón transmite profesionalidad, cariño y pasión por lo que hacen desde que entras por la puerta. El local es precioso, acogedor y cuidado hasta el último detalle. El trato es increíblemente cercano y los resultados hablan solos. Se nota cuando alguien trabaja con ilusión y amor por su profesión. Sin duda, un sitio especial al que siempre quieres volver.»</p>
           </div>
-          <b>— Nombre de la clienta</b>
+          <b>— Xiomara Evelyn V. · Google</b>
         </article>
         <article class="rev-card rv">
           <div>
             <div class="stars">★★★★★</div>
-            <p style="margin-top:.6rem">«<span class="demo-pill">Pegar aquí el texto de una reseña real de Google</span>»</p>
+            <p style="margin-top:.6rem">«Fui al centro de estética y peluquería y la experiencia no pudo ser mejor. El trato del equipo fue cercano, profesional y muy atento en todo momento. Se nota que disfrutan de su trabajo y transmiten mucha confianza. Me asesoraron de forma personalizada y el resultado superó mis expectativas, tanto en el cuidado estético como en el peinado. Además, el ambiente es acogedor y relajante, ideal para desconectar y mimarse un poco. Sin duda, un lugar que recomiendo al 100% y al que pienso volver.»</p>
           </div>
-          <b>— Nombre de la clienta</b>
+          <b>— Aina Reina Moll · Google</b>
         </article>
       </div>
 
@@ -875,7 +875,7 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
 <footer>
   <div class="wrap">
     <span>© 2026 Peluquería y Estética Sandra Trigo · Palma</span>
-    <button class="linkbtn" type="button" id="cookieOpen">Política de cookies</button>
+    <span style="display:flex;gap:1.4rem;flex-wrap:wrap"><button class="linkbtn" type="button" id="legalOpen">Aviso legal y privacidad</button><button class="linkbtn" type="button" id="cookieOpen">Política de cookies</button></span>
   </div>
 </footer>
 
@@ -899,8 +899,21 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
   <h3>Política de cookies</h3>
   <p><strong>Técnicas:</strong> guardamos en tu navegador tu elección sobre cookies para no volver a preguntarte.</p>
   <p><strong>Terceros:</strong> si aceptas, se carga Google Maps, que puede instalar sus propias cookies.</p>
-  <p><span class="demo-pill">Titular: Peluquería y Estética Sandra Trigo · NIF y datos legales pendientes de completar.</span></p>
+  <p>Titular: Peluquería y Estética Sandra Trigo · Carrer de Bartomeu Sureda i Miserol, 5, 07013 Palma · Tel. 603 80 37 28. Más datos en el <button class="linkbtn" type="button" id="legalFromCookie" style="color:var(--terra);font-weight:700">aviso legal</button>.</p>
   <button class="btn" type="button" id="cookieClose">Cerrar</button>
+</dialog>
+
+
+<dialog id="legalInfo">
+  <h3>Aviso legal y privacidad</h3>
+  <p><strong>Titular del sitio web:</strong> Peluquería y Estética Sandra Trigo <span class="demo-pill">Añadir nombre y apellidos o razón social del titular</span></p>
+  <p><strong>NIF/CIF:</strong> <span class="demo-pill">Añadir NIF del titular</span></p>
+  <p><strong>Domicilio:</strong> Carrer de Bartomeu Sureda i Miserol, 5, 07013 Sa Vileta – Son Rapinya, Palma (Illes Balears).</p>
+  <p><strong>Contacto:</strong> teléfono / WhatsApp 603 80 37 28 · <span class="demo-pill">Añadir correo electrónico del salón</span></p>
+  <p><strong>Datos personales:</strong> este sitio web no guarda ningún dato de quien lo visita. El formulario de reserva no envía nada a nuestros servidores: solo prepara un mensaje y abre WhatsApp en tu dispositivo. Los datos que escribas en ese mensaje (nombre, servicio, comentario) los recibe el salón por WhatsApp y los usa únicamente para gestionar tu cita. WhatsApp tiene su propia política de privacidad.</p>
+  <p><strong>Tus derechos:</strong> puedes pedir acceso, rectificación o supresión de tus datos, o presentar una reclamación ante la Agencia Española de Protección de Datos (aepd.es), escribiendo o llamando al salón.</p>
+  <p><strong>Contenido:</strong> los textos, fotos y marca de este sitio pertenecen a sus titulares. Las reseñas proceden de Google y se muestran con el nombre público de sus autoras.</p>
+  <button class="btn" type="button" id="legalClose">Cerrar</button>
 </dialog>
 
 <script>
@@ -1022,6 +1035,10 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
   function openDlg(){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
   $('cookieMore').addEventListener('click',openDlg);
   $('cookieOpen').addEventListener('click',openDlg);
+  var ld=$('legalInfo');
+  function openLegal(){if(dlg.open&&dlg.close)dlg.close();if(ld.showModal)ld.showModal();else ld.setAttribute('open','')}
+  $('legalOpen').addEventListener('click',openLegal);$('legalFromCookie').addEventListener('click',openLegal);
+  $('legalClose').addEventListener('click',function(){ld.close?ld.close():ld.removeAttribute('open')});
   $('cookieClose').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
 })();
 </script>
